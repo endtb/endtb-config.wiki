@@ -92,7 +92,7 @@ sudo wget https://raw.githubusercontent.com/Bahmni/bahmni-playbooks/release-0.89
 4. Download inventory file for endTB: 
 
 ```
-sudo wget https://raw.githubusercontent.com/Bahmni/endtb-config/2.1.0/playbooks/examples/inventory -O /etc/bahmni-installer/inventory
+sudo wget https://raw.githubusercontent.com/endtb/endtb-config/2.1.0/playbooks/examples/inventory -O /etc/bahmni-installer/inventory
 ```
 
 5. Change the timezone parameter in /etc/bahmni-installer/setup.yml after the below step:
