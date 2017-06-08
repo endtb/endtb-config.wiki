@@ -40,6 +40,6 @@ sudo bahmni --implementation_play=/var/www/bahmni_config/playbooks/all.yml -i in
 5. Run the batch program for the first time:
 
 ```
-sudo su -s /bin/bash bahmni <br/>
+sudo su -s /bin/bash bahmni
 /usr/bin/bahmni-batch
 ```
