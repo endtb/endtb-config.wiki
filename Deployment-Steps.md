@@ -44,7 +44,7 @@ sudo wget https://raw.githubusercontent.com/Bahmni/endtb-config/2.0.1/playbooks/
 6. Change the timezone parameter in /etc/bahmni-installer/setup.yml after the below step
 
 ```
-sudo wget https://raw.githubusercontent.com/Bahmni/endtb-config/2.0.1/playbooks/examples/setup.yml -O /etc/bahmni-installer/setup.yml
+sudo wget https://raw.githubusercontent.com/Bahmni/endtb-config/2.1.0/playbooks/examples/setup.yml -O /etc/bahmni-installer/setup.yml
 ```
 
 7. Run the installer:
