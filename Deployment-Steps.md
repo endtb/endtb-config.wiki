@@ -13,13 +13,19 @@ Please follow the below steps to upgrade Bahmni from Release 2.0.1 to 2.1.0
 2. Take a backup of the current database and implementation_config directory before proceeding forward
 Note: You can also use your own way of taking backup if you have one in place.
 
-`sudo bahmni -i inventory backup`
-`cp -R /var/www/implementation_config ~/implementation_config_backup`
+> sudo bahmni -i inventory backup
+
+> cp -R /var/www/implementation_config ~/implementation_config_backup
 
 3. Copy the latest endtb-config folder to the location /etc/bahmni-installer/deployment-artifacts
 
-`cd /etc/bahmni-installer/deployment-artifacts`
-`sudo rm -rf /etc/bahmni-installer/deployment-artifacts/endtb_config`
-`sudo wget https://github.com/endtb/endtb-config/archive/2.1.0.zip`
-`sudo unzip 2.1.0.zip`
-`sudo mv endtb-config-2.1.0 endtb_config`
+> cd /etc/bahmni-installer/deployment-artifacts
+
+> sudo rm -rf /etc/bahmni-installer/deployment-artifacts/endtb_config
+
+> sudo wget https://github.com/endtb/endtb-config/archive/2.1.0.zip
+
+> sudo unzip 2.1.0.zip
+
+> sudo mv endtb-config-2.1.0 endtb_config
+
