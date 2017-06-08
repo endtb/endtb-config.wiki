@@ -77,7 +77,7 @@ sudo yum install -y https://dl.bintray.com/bahmni/rpm/rpms/bahmni-installer-0.88
 
 ```
 cd /etc/bahmni-installer/deployment-artifacts
-sudo wget https://github.com/Bahmni/endtb-config/archive/2.1.0.zip
+sudo wget https://github.com/endtb/endtb-config/archive/2.1.0.zip
 sudo unzip 2.1.0.zip
 sudo mv endtb-config-2.1.0 endtb_config
 sudo cp endtb_config/dbdump/mysql_dump.sql openmrs_backup.sql
