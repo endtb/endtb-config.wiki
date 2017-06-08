@@ -134,3 +134,9 @@ fatal: [localhost]: FAILED! => {"changed": false, "failed": true, "msg": "Failed
 This appears to be some sort of certificate issue regarding accessing the folder on github where we have published release artifacts.  
 
 However, this issue appears to either be transitory or cleared up by running the same command multiple times.  If you do run into this error, try just re-running the last command.
+
+# Cutting a new release
+
+When you are ready to cut a new release, the following ticket describing the steps to cut the 2.1.0 release may be instructive:
+
+https://tickets.pih-emr.org/browse/ED-70
