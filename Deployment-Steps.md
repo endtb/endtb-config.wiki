@@ -14,24 +14,32 @@ sudo yum install -y https://dl.bintray.com/bahmni/rpm/rpms/bahmni-installer-0.88
 2. Take a backup of the current database and implementation_config directory before proceeding forward
 Note: You can also use your own way of taking backup if you have one in place:
 
-> sudo bahmni -i inventory backup <br/>
-> cp -R /var/www/implementation_config ~/implementation_config_backup
+```
+sudo bahmni -i inventory backup
+cp -R /var/www/implementation_config ~/implementation_config_backup
+```
 
 3. Copy the latest endtb-config folder to the location /etc/bahmni-installer/deployment-artifacts:
 
-> cd /etc/bahmni-installer/deployment-artifacts <br/>
-> sudo rm -rf /etc/bahmni-installer/deployment-artifacts/endtb_config <br/>
-> sudo wget https://github.com/endtb/endtb-config/archive/2.1.0.zip <br/>
-> sudo unzip 2.1.0.zip <br/>
-> sudo mv endtb-config-2.1.0 endtb_config
+```
+cd /etc/bahmni-installer/deployment-artifacts
+sudo rm -rf /etc/bahmni-installer/deployment-artifacts/endtb_config
+sudo wget https://github.com/endtb/endtb-config/archive/2.1.0.zip
+sudo unzip 2.1.0.zip
+sudo mv endtb-config-2.1.0 endtb_config
+```
 
 4. Run the installer:
  
-> sudo yum clean all <br/>
-> sudo bahmni -i inventory install <br/>
-> sudo bahmni --implementation_play=/var/www/bahmni_config/playbooks/all.yml -i inventory install-impl
- 
+```
+sudo yum clean all
+sudo bahmni -i inventory install
+sudo bahmni --implementation_play=/var/www/bahmni_config/playbooks/all.yml -i inventory install-impl
+```
+
 5. Run the batch program for the first time:
 
-> sudo su -s /bin/bash bahmni <br/>
-> /usr/bin/bahmni-batch
+```
+sudo su -s /bin/bash bahmni <br/>
+/usr/bin/bahmni-batch
+```
