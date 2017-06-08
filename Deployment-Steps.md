@@ -29,7 +29,25 @@ sudo unzip 2.1.0.zip
 sudo mv endtb-config-2.1.0 endtb_config
 ```
 
-4. Run the installer:
+4. Manually patching the Oracle Java playbook due to deprecation of old download links.
+
+```
+sudo wget https://raw.githubusercontent.com/Bahmni/bahmni-playbooks/release-0.89/roles/oracle-java/defaults/main.yml -O /opt/bahmni-installer/bahmni-playbooks/roles/oracle-java/defaults/main.yml
+``` 
+ 
+5. Download inventory file for endTB
+
+```
+sudo wget https://raw.githubusercontent.com/Bahmni/endtb-config/2.0.1/playbooks/examples/inventory -O /etc/bahmni-installer/inventory
+```   
+
+6. Change the timezone parameter in /etc/bahmni-installer/setup.yml after the below step
+
+```
+sudo wget https://raw.githubusercontent.com/Bahmni/endtb-config/2.0.1/playbooks/examples/setup.yml -O /etc/bahmni-installer/setup.yml
+```
+
+7. Run the installer:
  
 ```
 sudo yum clean all
@@ -37,7 +55,7 @@ sudo bahmni -i inventory install
 sudo bahmni --implementation_play=/var/www/bahmni_config/playbooks/all.yml -i inventory install-impl
 ```
 
-5. Run the batch program for the first time:
+8. Run the batch program for the first time:
 
 ```
 sudo su -s /bin/bash bahmni
