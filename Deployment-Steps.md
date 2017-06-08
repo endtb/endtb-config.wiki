@@ -1,4 +1,6 @@
-(Note--playbooks)
+**Note: ** Instead of these manual steps, you may want to consider using the endtb Ansible installer, which can be found here:
+
+https://github.com/endtb/endtb-playbooks
 
 # Upgrade endTB Bahmni from 2.0.1 to 2.1.0
 
