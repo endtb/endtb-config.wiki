@@ -7,6 +7,7 @@ Please follow the below steps to upgrade Bahmni from Release 2.0.1 to 2.1.0
 1. Download bahmni-installer and run it using the following commands
 
 `sudo yum remove -y bahmni-installer`
+
 `sudo yum install -y https://dl.bintray.com/bahmni/rpm/rpms/bahmni-installer-0.88-101.noarch.rpm`
 
 2. Take a backup of the current database and implementation_config directory before proceeding forward
