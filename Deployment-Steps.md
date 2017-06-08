@@ -1,4 +1,4 @@
-**Note: ** Instead of these manual steps, you may want to consider using the endtb Ansible installer, which can be found here:
+Note: Instead of these manual steps, you may want to consider using the endtb Ansible installer, which can be found here:
 
 https://github.com/endtb/endtb-playbooks
 
