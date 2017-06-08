@@ -2,7 +2,7 @@
 
 # Upgrade endTB Bahmni from 2.0.1 to 2.1.0
 
-Please follow the below steps to upgrade Bahmni from Release 2.0.1 to 2.1.0
+Please follow the below steps to upgrade Bahmni endTB from Release 2.0.1 to 2.1.0
 
 1. Download bahmni-installer and run it using the following commands:
 
