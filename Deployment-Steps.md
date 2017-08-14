@@ -266,23 +266,3 @@ sudo su -s /bin/bash bahmni
 /usr/bin/bahmni-batch
 
 ```
-
-# Troubleshooting/Errata
-
-Sometimes we are seeing an error similar to the following when attempting to install:
-
-```
-TASK [bahmniapps : Download bahmniapps from remote location as zip file] *******
-task path: /var/www/bahmni_config/playbooks/roles/bahmniapps/tasks/main.yml:4
-fatal: [localhost]: FAILED! => {"changed": false, "failed": true, "msg": "Failed to validate the SSL certificate for github-production-release-asset-2e65be.s3.amazonaws.com:443. Make sure your managed systems have a valid CA certificate installed. If the website serving the url uses SNI you need python >= 2.7.9 on your managed machine or you can install the `urllib3`, `pyopenssl`, `ndg-httpsclient`, and `pyasn1` python modules to perform SNI verification in python >= 2.6. You can use validate_certs=False if you do not need to confirm the servers identity but this is unsafe and not recommended. Paths checked for this platform: /etc/ssl/certs, /etc/pki/ca-trust/extracted/pem, /etc/pki/tls/certs, /usr/share/ca-certificates/cacert.org, /etc/ansible"}
-```
-
-This appears to be some sort of certificate issue regarding accessing the folder on github where we have published release artifacts.  
-
-However, this issue appears to either be transitory or cleared up by running the same command multiple times.  If you do run into this error, try just re-running the last command.
-
-# Cutting a new release
-
-When you are ready to cut a new release, the following ticket describing the steps to cut the 2.1.0 release may be instructive:
-
-https://tickets.pih-emr.org/browse/ED-70
