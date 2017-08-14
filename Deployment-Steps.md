@@ -21,13 +21,7 @@ sudo bahmni -i inventory backup
 cp -R /var/www/implementation_config ~/implementation_config_backup
 ```
 
-3. Delete the old bahmniendtb omod (necessary because of OpenMRS bug TRUNK--???)
-```
-sudo rm /opt/openmrs/modules/bahmniendtb*
-```
-
-
-4. Copy the latest endtb-config folder to the location /etc/bahmni-installer/deployment-artifacts:
+3. Copy the latest endtb-config folder to the location /etc/bahmni-installer/deployment-artifacts:
 
 ```
 cd /etc/bahmni-installer/deployment-artifacts
@@ -37,25 +31,25 @@ sudo unzip 2.2.0.zip
 sudo mv endtb-config-2.2.0 endtb_config
 ```
 
-5. Manually patching the Oracle Java playbook due to deprecation of old download links.
+4. Manually patching the Oracle Java playbook due to deprecation of old download links.
 
 ```
 sudo wget https://raw.githubusercontent.com/Bahmni/bahmni-playbooks/release-0.89/roles/oracle-java/defaults/main.yml -O /opt/bahmni-installer/bahmni-playbooks/roles/oracle-java/defaults/main.yml
 ``` 
  
-6. Download inventory file for endTB
+5. Download inventory file for endTB
 
 ```
 sudo wget https://raw.githubusercontent.com/endtb/endtb-config/2.2.0/playbooks/examples/inventory -O /etc/bahmni-installer/inventory
 ```   
 
-7. Change the timezone parameter in /etc/bahmni-installer/setup.yml after the below step
+6. Change the timezone parameter in /etc/bahmni-installer/setup.yml after the below step
 
 ```
 sudo wget https://raw.githubusercontent.com/endtb/endtb-config/2.2.0/playbooks/examples/setup.yml -O /etc/bahmni-installer/setup.yml
 ```
 
-8. Run the installer:
+7. Run the installer:
  
 ```
 sudo yum clean all
@@ -63,7 +57,7 @@ sudo bahmni -i inventory install
 sudo bahmni --implementation_play=/var/www/bahmni_config/playbooks/all.yml -i inventory install-impl
 ```
 
-9. Run the batch program for the first time:
+8. Run the batch program for the first time:
 
 ```
 sudo su -s /bin/bash bahmni
