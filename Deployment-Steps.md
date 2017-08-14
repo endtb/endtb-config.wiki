@@ -21,6 +21,12 @@ sudo bahmni -i inventory backup
 cp -R /var/www/implementation_config ~/implementation_config_backup
 ```
 
+**2.1 Delete the old bahmniendtb omod (necessary because of OpenMRS bug TRUNK--???)**
+```
+sudo rm /opt/openmrs/modules/bahmniendtb*
+```
+
+
 3. Copy the latest endtb-config folder to the location /etc/bahmni-installer/deployment-artifacts:
 
 ```
@@ -84,12 +90,6 @@ sudo unzip 2.2.0.zip
 sudo mv endtb-config-2.2.0 endtb_config
 sudo cp endtb_config/dbdump/mysql_dump.sql openmrs_backup.sql
 ```
-
-2a. Delete the old bahmniendtb omod (necessary because of OpenMRS bug TRUNK--???)
-```
-sudo rm /opt/openmrs/modules/bahmniendtb*
-```
-
 3. Manually patching the Oracle Java playbook due to deprecation of old download links:
 
 ```
