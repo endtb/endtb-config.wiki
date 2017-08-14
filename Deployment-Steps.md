@@ -21,7 +21,7 @@ sudo bahmni -i inventory backup
 cp -R /var/www/implementation_config ~/implementation_config_backup
 ```
 
-**2.1 Delete the old bahmniendtb omod (necessary because of OpenMRS bug TRUNK--???)**
+2.1 Delete the old bahmniendtb omod (necessary because of OpenMRS bug TRUNK--???)
 ```
 sudo rm /opt/openmrs/modules/bahmniendtb*
 ```
