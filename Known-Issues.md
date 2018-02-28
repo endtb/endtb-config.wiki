@@ -12,7 +12,7 @@ pkg_resources.DistributionNotFound: Click`
 
 ### **Solved by**
 ---
-> (1) yum -y update
+> (1) yum --disable_repo=bahmni update
 
 > (2) yum install epel-release
 
