@@ -136,8 +136,9 @@ However, this issue appears to either be transitory or cleared up by running the
 
 # Cutting a new release
 
-When you are ready to cut a new release, the following ticket describing the steps to cut the 2.2.0 release may be instructive:
+When you are ready to cut a new release, the following tickets describing the steps to cut the 2.2.0 and 2.3.0/2.3.1 releases may be instructive:
 
+https://tickets.pih-emr.org/browse/ED-152
 https://tickets.pih-emr.org/browse/ED-100
 
 
