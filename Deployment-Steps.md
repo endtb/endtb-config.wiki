@@ -2,7 +2,7 @@ Note: Instead of these manual steps, you may want to consider using the endtb-sp
 
 https://github.com/endtb/endtb-playbooks
 
-# Install endTB Bahmni from 2.3.3 for the first time
+# Install endTB Bahmni 2.3.3 for the first time
 
 Please follow the below steps to install Bahmni from Release 2.3.3 with the base database dump provided for endTB.
 
