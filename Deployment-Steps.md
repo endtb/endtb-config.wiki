@@ -13,7 +13,7 @@ sudo git clone https://github.com/endtb/endtb-scripts.git
 cd endtb-scripts
 chmod 755 install-packages.sh
 sh +x install-packages.sh
-sudo yum install -y https://dl.bintray.com/bahmni/rpm/rpms/bahmni-installer-0.89-193.noarch.rpm
+sudo yum install http://repo.mybahmni.org/releases/bahmni-installer-0.89-193.noarch.rpm
 ```
 
 2. Copy the latest endtb-config folder and base database dump (from endtb-config folder) to the location /etc/bahmni-installer/deployment-artifacts:
